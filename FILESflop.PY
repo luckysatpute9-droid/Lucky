@@ -1,0 +1,34 @@
+FILES 
+ X - THIS MODE WILL CREATE THE FILE AND IF ALREDY EXITS WE WILL GET AN ANOTHER ERROR BACK 
+
+W
+A 
+R 
+"""
+#MODE 1 X - JUST TO CREAT THE FILE 
+# OPEN ( GARBA.TXT".TXT,"W")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
